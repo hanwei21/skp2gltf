@@ -1,0 +1,8 @@
+# 构建产物 / 分发包 / 本地测试输出
+/build/
+/dist/
+/test_out/
+*.log
+
+# Trimble SketchUp SDK（专有二进制，不随源码仓库分发；获取方式见 README.md）
+/third_party/sketchup-sdk/
